@@ -282,7 +282,7 @@
 								<!-- <p><span class="events_page_dates alt_date">November 6th</span> <br> <span class="events_page_speakers">David I</span><br/>24 years<br/><em>Northland Home Group</em></p>
 								<p><span class="events_page_dates alt_date">November 13th</span> <br> <span class="events_page_speakers">Jackey Babb</span><br/>11 years<br/><em>Fellowship You Crave</em></p>
 								<p><span class="events_page_dates alt_date">November 20th</span> <br> <span class="events_page_speakers">Robin R</span><br/>25 years<br/><em></em></p> -->
-								<p><span class="events_page_dates alt_date">December 4th</span> <br> <span class="events_page_speakers">tba</span><br/><em></em></p>
+								<p><span class="events_page_dates alt_date">December 4th</span> <br> <span class="events_page_speakers">Robert R.</span><br/><em>Fellowship You Crave</em></p>
 								<p><span class="events_page_dates alt_date">December 11th</span> <br> <span class="events_page_speakers">tba</span><br/><em></em></p>
 								<p><span class="events_page_dates alt_date">December 18th</span> <br> <span class="events_page_speakers">tba</span><br/><em></em></p>
 								
