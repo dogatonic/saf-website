@@ -1,0 +1,52 @@
+/* Scoped additions to the site's Bootstrap and SAF palette. No remote resources. */
+.ct-shell { min-height: 100vh; font-family: Montserrat, Arial, sans-serif; color: #343a40; }
+.ct-site-header { border-top: .6rem solid #8c0806; padding: 1.2rem 1.5rem; box-shadow: 0 .2rem .5rem #0002; }
+.ct-site-header .logolink { font-family: 'Libre Baskerville', Georgia, serif; }
+.ct-site-header nav { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; margin-top: .5rem; }
+.ct-shell a { color: #7d0705; text-decoration: underline; }
+.ct-shell .logolink { color: #111; text-decoration: none; }
+.ct-shell h1 { font-size: clamp(1.65rem, 5vw, 2.3rem); margin-bottom: 1.25rem; }
+.ct-shell h2 { font-size: 1.45rem; margin: 1.5rem 0 1rem; }
+.ct-shell h3 { font-size: 1.1rem; margin: 1.5rem 0 .75rem; font-weight: 700; }
+.ct-shell button, .ct-shell .form-control, .ct-shell nav a { min-height: 44px; }
+.ct-shell button { margin: .5rem 0; white-space: normal; }
+.ct-shell .form-control { color: #212529; border-color: #72777d; }
+.ct-shell :focus-visible { outline: 3px solid #005fcc; outline-offset: 3px; }
+.ct-registration { max-width: 48rem; }
+.ct-registration fieldset, .ct-acceptance { border: 1px solid #aaa; border-radius: .4rem; padding: 1.2rem; margin: 1.5rem 0; }
+.ct-registration legend { width: auto; padding: 0 .4rem; font-size: 1.3rem; }
+.ct-check { display: flex; align-items: flex-start; gap: .8rem; margin: 1rem 0; }
+.ct-check input, .ct-records input { width: 24px; height: 24px; flex-shrink: 0; margin-top: .1rem; }
+.ct-check label { min-height: 44px; cursor: pointer; }
+.ct-waiver-link { font-weight: bold; display: inline-block; padding: .75rem 0; }
+.ct-error { color: #970b08; font-weight: 600; }
+.ct-dev { background: #fff0bf; color: #413000; padding: .75rem 1.5rem; }
+.ct-agreement { max-width: 58rem; line-height: 1.65; overflow-wrap: anywhere; }
+.ct-details { display: grid; grid-template-columns: minmax(9rem, 1fr) 2fr; gap: .5rem 1rem; overflow-wrap: anywhere; }
+.ct-details dd { margin: 0 0 .5rem; }
+.ct-emergency { display: inline-block; padding: .7rem; font-size: 1.35rem; font-weight: bold; border: 2px solid #8c0806; border-radius: .3rem; }
+.ct-signature { font-size: 1.35rem; }
+.ct-filters { padding: 1rem; background: #f3f3f3; border-radius: .4rem; margin-bottom: 1rem; }
+.ct-action { max-width: 20rem; }
+.ct-single-action { margin: 1rem 0; }
+.ct-pages { display: flex; justify-content: space-between; margin-top: 1.5rem; }
+.ct-footer { color: white; padding: 1.5rem; }
+.ct-shell .ct-footer a { color: white; }
+.ct-skip { position: absolute; left: -10000px; }
+.ct-skip:focus { left: 1rem; top: 1rem; background: white; padding: 1rem; z-index: 10; }
+@media (max-width: 600px) { .ct-details { display: block; } .ct-details dt { margin-top: 1rem; } .ct-site-header { padding: 1rem; } }
+@media print {
+    @page { margin: .65in; }
+    body, .ct-shell { background: white; color: black; max-width: none; font-family: Georgia, serif; }
+    .no-print, .ct-site-header nav, .ct-footer, .socket, .ct-skip { display: none !important; }
+    .ct-shell main.container { max-width: none; padding: 0 !important; }
+    .ct-site-header { padding: 0 0 .3in; box-shadow: none; border: 0; }
+    .ct-agreement { font-size: 11pt; line-height: 1.45; max-width: none; }
+    .ct-agreement h3 { break-after: avoid; }
+    .ct-agreement p { orphans: 3; widows: 3; }
+    .ct-details { display: block; font-size: 11pt; }
+    .ct-details dd { margin-bottom: .6rem; }
+    .ct-emergency { border: 0; padding: 0; color: black !important; }
+    a { color: black !important; }
+    .ct-shell h1 { font-size: 18pt; }
+}

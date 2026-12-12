@@ -1,0 +1,3 @@
+# Closed until the host administrator installs the reviewed Basic Auth configuration.
+# See docs/SAF_CARETAKERS_SETUP.md. Never replace this with public access.
+Require all denied

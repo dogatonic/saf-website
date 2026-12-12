@@ -1,0 +1,12 @@
+# SERVER-ONLY EXAMPLE: replace the deny-all admin .htaccess after private setup.
+# Edit the absolute path on the server. Do not append this to other Require rules.
+# Verify Hostinger supports RequireAll/Require expr; keep denied if unsupported.
+AuthType Basic
+AuthName "SAF Caretakers Administration"
+AuthUserFile /absolute/private/caretakers/development.htpasswd
+<RequireAll>
+    Require expr "%{HTTPS} == 'on'"
+    Require expr "%{HTTP_HOST} == 'dev.safaustin.org'"
+    Require expr "%{REQUEST_URI} =~ m#^/caretakers/admin(?:/|$)#"
+    Require valid-user
+</RequireAll>

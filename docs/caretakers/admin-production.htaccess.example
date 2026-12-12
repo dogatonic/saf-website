@@ -1,0 +1,12 @@
+# SERVER-ONLY EXAMPLE: production activation/deployment needs separate approval.
+# Edit the absolute path on the server. Do not append this to other Require rules.
+# Verify Hostinger supports RequireAll/Require expr; keep denied if unsupported.
+AuthType Basic
+AuthName "SAF Caretakers Administration"
+AuthUserFile /absolute/private/caretakers/production.htpasswd
+<RequireAll>
+    Require expr "%{HTTPS} == 'on'"
+    Require expr "%{HTTP_HOST} == 'safaustin.org' || %{HTTP_HOST} == 'www.safaustin.org'"
+    Require expr "%{REQUEST_URI} =~ m#^/caretakers/admin(?:/|$)#"
+    Require valid-user
+</RequireAll>

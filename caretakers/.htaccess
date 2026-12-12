@@ -1,0 +1,11 @@
+# HTTPS and Basic Authentication are installed manually using hPanel/.htaccess.
+# DirectoryIndex avoids the parent application's rewrite entry point.
+DirectoryIndex index.php
+Options -Indexes -MultiViews
+LimitRequestBody 32768
+
+# The z_dev filesystem installation must only be served at its subdomain root.
+# PHP independently checks hostname, document root, script path and request path.
+RewriteEngine On
+RewriteCond %{REQUEST_URI} !^/caretakers(?:/|$)
+RewriteRule ^ - [F,L]
