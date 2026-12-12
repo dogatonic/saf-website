@@ -50,5 +50,5 @@ ct_input('email', 'Email address', 255, 'email', false, 'email');
 <?php ct_input('signature', 'Electronic signature — full legal name', 200); ?>
 <p>By typing your name, you intend to electronically sign the agreement.</p></section>
 <p>SAF collects this information to document your volunteer waiver and contact someone in an emergency. Access is restricted to authorized personnel. For questions about your records, contact <a href="mailto:info@safaustin.org">info@safaustin.org</a>.</p>
-<button class="btn btn-outline-dark" type="submit">Submit volunteer waiver</button></form>
+<button class="btn btn-warning" type="submit">Submit volunteer waiver</button></form>
 <?php ct_footer(); ?>
