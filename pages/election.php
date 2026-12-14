@@ -48,7 +48,7 @@ $sElectionSpecific = "election2026_v1";
 			
 			?> 
 		
-		<div class="container my-4  text-center " style="font-size: 2.5rem; color: #720608;">
+		<div class="container-fluid my-4  text-center " style="font-size: 2.5rem; color: #720608;">
 		Voting polls are closed at this time.
 		</div>	
 		<?php 
@@ -57,10 +57,10 @@ $sElectionSpecific = "election2026_v1";
 		// but not show this if bpex is "/results" or "/audit" (which are handled below)
 		} elseif($sBpex == "/closed" || $sBpex == "/"){
 			?>
-			<div class="container my-4  text-center  messages" style="font-size:2rem; color: blue;">Current SAF members may cast ballots in person or online*</div>
-			<div class="container my-4  text-center  messages" style="font-size:1.7rem; color: blue;">Voting period is September 2 - 9, 2025</div>
-		<!-- <div class="container my-4  text-center  messages" style="font-size:2rem; color: blue;">Voting period is September 4 - 11, 2024</div> -->
-		<div class="container my-4  text-center " style="font-size: large; color: black;">
+			<div class="container-fluid my-4  text-center  messages" style="font-size:2rem; color: blue;">Current SAF members may cast ballots in person or online*</div>
+			<div class="container-fluid my-4  text-center  messages" style="font-size:1.7rem; color: blue;">Voting period is September 2 - 9, 2025</div>
+		<!-- <div class="container-fluid my-4  text-center  messages" style="font-size:2rem; color: blue;">Voting period is September 4 - 11, 2024</div> -->
+		<div class="container-fluid my-4  text-center " style="font-size: large; color: black;">
 		Members of the <strong>Suburban Alcoholic Foundation</strong> will elect seven new trustees this month to serve on the SAF Board of Trustees. 
 		 The list of candidates was posted at the clubhouse in August in accordance with the SAF bylaws.<br/>
 		 Trustees serve a 3-year term on the Board.
@@ -102,7 +102,7 @@ at the SAF office during normal office hours on Wednesday Sept. 2nd, and continu
 			}
 		?>
 		<div id='' class="container" style=''>
-		<div class="container my-4  text-center  messages" style="font-size:2rem; color: blue;">Voting Results (<? echo count($data); ?> ballots to date)</div>
+		<div class="container-fluid my-4  text-center  messages" style="font-size:2rem; color: blue;">Voting Results (<? echo count($data); ?> ballots to date)</div>
 		<?php echo $electionMenu; ?>
 		<?php
 		
@@ -156,7 +156,7 @@ at the SAF office during normal office hours on Wednesday Sept. 2nd, and continu
 			?>
 
 		<div id='' class="container" style=''>
-				<div class="container my-4  text-center  messages" style="font-size:2rem; color: blue;">Audit Results (<? echo count($data); ?> ballots to date)</div>
+				<div class="container-fluid my-4  text-center  messages" style="font-size:2rem; color: blue;">Audit Results (<? echo count($data); ?> ballots to date)</div>
 				<?php echo $electionMenu; ?>
 				<?php
 

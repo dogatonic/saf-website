@@ -74,6 +74,9 @@ h1.clubhouseHeading {
 	text-shadow: 2px 2px #000;
 }
 
+.h3_darkred {
+	color: #8C0806;
+}
 .ballot_container{
 	display: flex;
 	flex-direction: row;

@@ -28,7 +28,7 @@
 				<h1 class="text-dark pt-4">Come Join Us!</h1>
 				<div class="border-top border-primary w-25 mx-auto my-3"></div>
 			</div>
-			<div class="container my-1" style='border:0px solid #f00; padding:20px 0px;'>
+			<div class="container-fluid my-1" style='border:0px solid #f00; padding:20px 0px;'>
 				<p class="statement">
 				<img src="/img/saf_dinner_large.png" alt="Member Appreciation Dinner" style='border: 1px solid #888;' class='___faux_northland'>
 				</p>

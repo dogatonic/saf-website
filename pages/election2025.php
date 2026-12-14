@@ -37,7 +37,7 @@ $myIP = $_SERVER['REMOTE_ADDR'];
 			<div class="border-top border-primary w-25 mx-auto my-3"></div>
 			<p class="lead"></p>
 		</div> -->
-		<div class="container my-4  text-center  messages" style="font-size:2rem; color: blue;">Voting period is September 3 - 10, 2025</div>
+		<div class="container-fluid my-4  text-center  messages" style="font-size:2rem; color: blue;">Voting period is September 3 - 10, 2025</div>
 		<?php 
 		if( ($bDebug && false)) {
 			echo "<div>$now</div>";
@@ -49,14 +49,14 @@ $myIP = $_SERVER['REMOTE_ADDR'];
 			?> 
 		
 
-		<div class="container my-4  text-center " style="font-size: 3rem; color: #720608;">
+		<div class="container-fluid my-4  text-center " style="font-size: 3rem; color: #720608;">
 		Voting polls are closed.
 		</div>	
 		<!-- <div style="text-align: center;" class="candidate_lineup"><img src="/img/2024candidateLineup.png" alt="candidate photos" class="" style=" margin: 0px auto;"></div> -->
 		<?php } else {
 			?>
-		<!-- <div class="container my-4  text-center  messages" style="font-size:2rem; color: blue;">Voting period is September 4 - 11, 2024</div> -->
-		<div class="container my-4  text-center " style="font-size: large; color: black;">
+		<!-- <div class="container-fluid my-4  text-center  messages" style="font-size:2rem; color: blue;">Voting period is September 4 - 11, 2024</div> -->
+		<div class="container-fluid my-4  text-center " style="font-size: large; color: black;">
 		If you are a member in good standing you may vote online for the new members of the Board of Trustees. <br/>(eligibility requirements shown below)
 		</div>
 

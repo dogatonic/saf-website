@@ -34,6 +34,10 @@ switch($sApex){
         $sTitle = "SAF - Membership";
         $sPageInclude = $sApex;
     break;
+    case 'donate':
+        $sTitle = "SAF - Donate";
+        $sPageInclude = $sApex;
+    break;
     case 'find_us':
         $sTitle = "SAF - Find Us";
         $sPageInclude = $sApex;

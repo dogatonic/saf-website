@@ -27,7 +27,7 @@
 			<p class="lead">  </p>
 		</div> -->
 
-		<div class="container my-4  text-center ">
+		<div class="container-fluid my-4  text-center ">
 		
 			<div class="btn-group buttonGroupAbout" role="group" aria-label="meetings" style="width: 100%; max-width: 40rem;">
 				<button type="button" id="bAboutPhilosophy" class="btn bAboutGroup btn-secondary" style="font-size: 1.2rem;">The Foundation</button>
@@ -41,7 +41,7 @@
 				<h1 class="text-dark pt-4">Our History</h1>
 				<div class="border-top border-primary w-25 mx-auto my-3"></div>
 			</div>
-			<div class="container my-1" style='border:0px solid #f00; padding:20px 0px;'>
+			<div class="container-fluid my-1" style='border:0px solid #f00; padding:20px 0px;'>
 				<p class="statement">
 				<?php require_once(__ROOT__ . "/includes/page_parts/history.php"); ?>
 				</p>
@@ -53,7 +53,7 @@
 				<h1 class="text-dark pt-4">The Foundation</h1>
 				<div class="border-top border-primary w-25 mx-auto my-3"></div>
 			</div>
-			<div class="container my-5 bodydiv">
+			<div class="container-fluid my-5 bodydiv">
 				<p class="statement">
 The SUBURBAN ALCOHOLIC FOUNDATION (SAF) was
 incorporated by members of the Suburban Group in 1955. The Foundation was established to provide a
@@ -78,7 +78,7 @@ Any sober member of the Northland Group of Alcoholics Anonymous may join the Fou
 						<div class="border-top border-primary w-25 mx-auto my-3"></div>
 						<p class="lead"></p>
 			</div>
-			<div class="container my-5 bodydiv">
+			<div class="container-fluid my-5 bodydiv">
 				<ul class="statement">
 					<li>Financial support in itself is a great service. We use these contributions for the maintenance and upkeep of our meeting facility. </li>
 					<li>Eligibility to vote on foundation issues. </li>
@@ -92,7 +92,7 @@ Any sober member of the Northland Group of Alcoholics Anonymous may join the Fou
 						<div class="border-top border-primary w-25 mx-auto my-3"></div>
 						<p class="lead"></p>
 			</div>
-			<div class="container my-5 " style="max-width: 700px;">
+			<div class="container-fluid my-5 " style="max-width: 700px;">
 				
 					<div class="image-scale">
 						<div class="image-scale-img">

@@ -1,7 +1,7 @@
 
 
 		<!-- Three Column Section -->
-		<div id='meetingsLinkDivButton' class="container mt-4 mb-3 bodydiv">
+		<div id='meetingsLinkDivButton' class="container-fluid mt-4 mb-3 bodydiv">
 			<div class="row">
 				<div class="col-sm-6 col-md-4">
 					<div class="row services">
@@ -61,7 +61,6 @@
 							<!-- <img src="/img/2025newyear.png" alt="Happy New Year" style='width: 50%; height: auto;'> -->
 							<!-- <img src="/img/2025newyear.png" alt="Happy New Year" style=''> -->
 
-							<div>
 							<!-- <strong>SAF Board Election</strong><br/>
 							<span style="white-space: nowrap; color: #ff4800ff">Sept 3rd - 10th, 2025</span><br>
 							<span style="font-style: italic;">It's time again for Foundation Members to elect 7 new Members to the SAF Board of Trustees.</span><br>

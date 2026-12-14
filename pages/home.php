@@ -56,14 +56,14 @@
 			<p class="statement">Home of the Northland Group of Alcoholics Anonymous</p>
 			<!-- <p class="lead">The SAF facility is open for in-person meetings 7 Days a week.<br>Check the <a class="blue-link" href="/meetings">Meetings page</a> for scheduled times.</p> -->
 		</div>
-		<div class="container mt-4 mb-5 bodydiv">
+		<div class="container-fluid mt-4 mb-5 bodydiv">
 			<!-- <p class="statement">SAF is having the 2024 election this month, to elect seven new trustees to serve on the Board of Trustees.  SAF members can vote online or in-person at the clubhouse. <a href="/election">More information here...</a> </p> -->
 			<!-- <p class="statement2">The <strong>Suburban Alcoholic Foundation</strong> (SAF) was established as a non profit corporation in 1955 to 
 			be a permanent home for the Northland Group of Alcoholics Anonymous in Austin, Texas. 
 			The SAF Facility is open for scheduled meetings, operating at full capacity in both Big and Little rooms.
 			To find Northland Group online meetings and other information, visit the <a href="http://www.northlandgroup.org" target="_blank">Northland Group website.</a></p> -->
 
-			<p class="statement2 text-center" style="width: 1130px;">The <strong><a href="/find_us">Suburban Alcoholic Foundation</a></strong> (SAF) was established as a nonprofit corporation in 1955 to provide a permanent home for 
+			<p class="statement2 text-center" style="margin-left:60px; margin-right:60px;">The <strong><a href="/find_us">Suburban Alcoholic Foundation</a></strong> (SAF) was established as a nonprofit corporation in 1955 to provide a permanent home for 
 			Alcoholics Anonymous meetings in Austin, Texas. For over 40 years, the SAF facility has served as the home of the Northland Group of Alcoholics Anonymous and 
 			hosts regularly scheduled meetings, seven days a week.
 			<!-- in both the Big Room and the Little Room. -->

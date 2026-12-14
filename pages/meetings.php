@@ -27,12 +27,12 @@ require_once(__ROOT__ . "/includes/data/inperson_meetings.php");
 		<!-- End Fixed Background IMG -->	
 
 		<!-- Main Page Heading -->
-		<div class="container my-1 ">
+		<div class="container-fluid my-1 ">
 			<p class="statement2" style='text-align: center; display: none;'>In person meetings are open! The SAF facility has opened it's doors.</p>
 		</div>
 		<!-- END: Main Page Heading -->
 
-		<div class="container my-1  text-center ">
+		<div class="container-fluid my-1  text-center ">
 			<div class="btn-group buttonGroupMeetings" role="group" aria-label="meetings" style="width: 100%; max-width: 40rem;">
 				<button type="button" id="bMeetingsIP" class="btn bMeetingsGroup btn-secondary">In Person Meetings</button>
 				<button type="button" id="bMeetingsOL" class="btn bMeetingsGroup btn-secondary-2">Online Meetings</button>

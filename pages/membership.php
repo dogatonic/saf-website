@@ -27,7 +27,7 @@
 			<p class="lead"></p>
 		</div>
 
-		<div class="container my-5 bodydiv">
+		<div class="container-fluid my-5 bodydiv">
 			<div class="row mb-4">
 				<div class="col-md-5">
 					<h2>Gratitude</h2>
