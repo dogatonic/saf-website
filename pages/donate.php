@@ -59,6 +59,11 @@
 					<div class="payDues">
 						<h3 class="h3_darkred">Make a Charitable Contribution Today</h3>
 					</div>
+					<div style="background: #d8ebf9; border: 3px solid #b0cde1; border-radius: 8px; padding:10px; margin: 0px 0px 20px 0px; color: #2b2b2b;">
+						<strong>Service charges:</strong> <em>The SAF does incur a service charge for donations made by credit card or other electronic payment methods.  
+							Charitable donations made by check allow all of a contribution to reach SAF's bank account.
+						<br/>Contact the office for details.</em>
+					</div>
 					<div style="background: #ddd; border-radius: 8px; padding:10px; margin: 0px 0px 20px 0px;">
 						
 						<div id="paypal-container-CTXE2M3LNCB3E"></div>
@@ -73,6 +78,16 @@
 				</div>
 
 			</div>
+			<div class="row mb-4">
+				<div style="background: #f7dede; border-radius: 8px; padding:10px; margin: 0px 7%; color: #2b2b2b; text-align: center;">
+					<h3 class="h3_darkred">QUESTIONS</h3>
+					<div style="">
+If you have questions about a charitable contribution, or would like to discuss donation options that require SAF Board of Trustees approval, 
+you may call the SAF office at (512) 452-6784, email the foundation at <a href="mailto:info@safaustin.org">info@safaustin.org</a>, 
+	and/or contact the 2026/27 SAF Board of Trustees chairperson Jennifer I. at (512) 751-0577.
+					</div>
+			</div>
+			
 		</div>
 
 
