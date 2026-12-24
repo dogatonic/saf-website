@@ -167,11 +167,17 @@
 								<p><span class="events_page_dates alt_date">November 11th</span> <br> <span class="events_page_speakers">Trisha C.</span><br/><em>Northland</em></p>
 								<p><span class="events_page_dates alt_date">November 18th</span> <br> <span class="events_page_speakers">tba</span><br/><em></em></p>
 								<p><span class="events_page_dates alt_date">November 25th</span> <br> <span class="events_page_speakers">tba</span><br/><em></em></p> -->
-								<p><span class="events_page_dates alt_date">December 2nd</span> <br> <span class="events_page_speakers">Ryan W.</span><br/><em>Hair of the Dog</em></p>
-								<p><span class="events_page_dates alt_date">December 9th</span> <br> <span class="events_page_speakers">Bailey</span><br/><em>Boiled as an owl</em></p>
+								<!-- <p><span class="events_page_dates alt_date">December 2nd</span> <br> <span class="events_page_speakers">Ryan W.</span><br/><em>Hair of the Dog</em></p>
+								<p><span class="events_page_dates alt_date">December 9th</span> <br> <span class="events_page_speakers">Bailey</span><br/><em>Boiled as an owl</em></p> -->
 								<p><span class="events_page_dates alt_date">December 16th</span> <br> <span class="events_page_speakers">Nick Reeves</span><br/><em>Northland</em></p>
-								<p><span class="events_page_dates alt_date">December 23rd</span> <br> <span class="events_page_speakers">Kris T.</span><br/><em>Monday night speaker</em></p>
-								<p><span class="events_page_dates alt_date">December 30th</span> <br> <span class="events_page_speakers">Blake Estrada</span><br/><em>Northland</em></p>
+								<p><span class="events_page_dates alt_date">December 23rd</span> <br> <span class="events_page_speakers">Kris T.</span><br/><em>Monday Night Speaker Meeting</em></p>
+								<p><span class="events_page_dates alt_date">December 30th</span> <br> <span class="events_page_speakers">Blake E.</span><br/><em>Northland</em></p>
+
+								<p><span class="events_page_dates">January 6th</span> <br> <span class="events_page_speakers">Sal S.</span><br/><em>Properly Armed</em></p>
+								<p><span class="events_page_dates">January 13th</span> <br> <span class="events_page_speakers">Corbin</span><br/><em>The Great Fact</em></p>
+								<p><span class="events_page_dates">January 20th</span> <br> <span class="events_page_speakers">John E.</span><br/><em>Properly Armed</em></p>
+								<p><span class="events_page_dates">January 27th</span> <br> <span class="events_page_speakers">Lyndsey S.</span><br/><em>Northland</em></p>
+
 
 								<div class="border-top border-primary w-50 mx-auto my-3"></div>
 								<p>Wednesday night features speakers with less than 10 years of sobriety.</p>
@@ -282,10 +288,15 @@
 								<!-- <p><span class="events_page_dates alt_date">November 6th</span> <br> <span class="events_page_speakers">David I</span><br/>24 years<br/><em>Northland Home Group</em></p>
 								<p><span class="events_page_dates alt_date">November 13th</span> <br> <span class="events_page_speakers">Jackey Babb</span><br/>11 years<br/><em>Fellowship You Crave</em></p>
 								<p><span class="events_page_dates alt_date">November 20th</span> <br> <span class="events_page_speakers">Robin R</span><br/>25 years<br/><em></em></p> -->
-								<p><span class="events_page_dates alt_date">December 4th</span> <br> <span class="events_page_speakers">Robert R.</span><br/><em>Fellowship You Crave</em></p>
+								<!-- <p><span class="events_page_dates alt_date">December 4th</span> <br> <span class="events_page_speakers">Robert R.</span><br/><em>Fellowship You Crave</em></p>
 								<p><span class="events_page_dates alt_date">December 11th</span> <br> <span class="events_page_speakers">tba</span><br/><em></em></p>
-								<p><span class="events_page_dates alt_date">December 18th</span> <br> <span class="events_page_speakers">tba</span><br/><em></em></p>
-								
+								<p><span class="events_page_dates alt_date">December 18th</span> <br> <span class="events_page_speakers">tba</span><br/><em></em></p> -->
+								<p><span class="events_page_dates alt_date">January 1st</span> <br> <span class="events_page_speakers">tba</span><br/><em></em></p>
+								<p><span class="events_page_dates alt_date">January 8th</span> <br> <span class="events_page_speakers">tba</span><br/><em></em></p>
+								<p><span class="events_page_dates alt_date">January 15th</span> <br> <span class="events_page_speakers">tba</span><br/><em></em></p>
+								<p><span class="events_page_dates alt_date">January 22nd</span> <br> <span class="events_page_speakers">tba</span><br/><em></em></p>
+								<p><span class="events_page_dates alt_date">January 29th</span> <br> <span class="events_page_speakers">tba</span><br/><em></em></p>
+
 
 
 
@@ -388,10 +399,16 @@ very active in AA! They say “yes” to the recovery community and to their rel
 							<span style="padding: 4px; color: hwb(243 1% 28%);">Kay and John, AA/Alanon, have bee married for 39 years and have been very active in their recovery. 
 								John’s home group is Step Brothers in Marble Falls and Kay's home group is Winner's Circle in Kingsland.  They are "old timers" in their programs!</span>
 							</p> -->
-							<p><span class="events_page_dates alt_date">December 5th</span> <br>
+							<!-- <p><span class="events_page_dates alt_date">December 5th</span> <br>
 							<span class="events_page_speakers">Terri L. & Sarah S.</span><br/><em></em><br>
 							<span style="padding: 4px; color: hwb(243 1% 28%);">Terri L. and Sarah S are both Terri has 24 years, and Sarah, 6 years. <br/>Both are frequent vistors of Northland and the Great Fact.</span>
+							</p> -->
+
+							<p><span class="events_page_dates alt_date">January 2nd</span> <br>
+							<span class="events_page_speakers">Rosy H. & Todd W.</span><br/><em></em><br>
+							<span style="padding: 4px; color: hwb(243 1% 28%);">Alanon & AA speakers from Northland will share how their recovery supports their relationship.</span>
 							</p>
+		
 							
 
 							<div class="border-top border-primary w-50 mx-auto my-3"></div>
