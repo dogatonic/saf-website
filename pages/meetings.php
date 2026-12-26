@@ -17,7 +17,7 @@ require_once(__ROOT__ . "/includes/data/inperson_meetings.php");
 		<div class="fixed-background fixed-background-nothome">
 			<div class="row text-light bannerOpaqueLayerGreen" style="height: 6rem; padding-top: 20px;">
 				<div class="col-12 text-center ">
-					<h1 class="clubhouseHeading">Meetings & Events</h1>
+					<h1 class="clubhouseHeading">Northland Group Meetings & Events</h1>
 				</div>
 			</div>
 			<div class="fixed-wrap">
@@ -34,8 +34,8 @@ require_once(__ROOT__ . "/includes/data/inperson_meetings.php");
 
 		<div class="container-fluid my-1  text-center ">
 			<div class="btn-group buttonGroupMeetings" role="group" aria-label="meetings" style="width: 100%; max-width: 40rem;">
-				<button type="button" id="bMeetingsIP" class="btn bMeetingsGroup btn-secondary">In Person Meetings</button>
-				<button type="button" id="bMeetingsOL" class="btn bMeetingsGroup btn-secondary-2">Online Meetings</button>
+				<button type="button" id="bMeetingsIP" class="btn bMeetingsGroup btn-secondary">Meetings</button>
+				<!-- <button type="button" id="bMeetingsOL" class="btn bMeetingsGroup btn-secondary-2">Online Meetings</button> -->
 				<button type="button" id="bMeetingsEV" class="btn bMeetingsGroup btn-secondary">Events</button>
 			</div>
 		</div>

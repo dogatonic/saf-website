@@ -1,7 +1,7 @@
 <!-- BEGIN: Div for In Person meeting schedule -->
 <div id='divMeetingsIP' class="container my-1" style='border:0px solid #00f;'>
 	<div class="col-12 text-center bodydiv">
-		<h1 class="text-dark pt-4">In Person AA Meetings</h1>
+		<h1 class="text-dark pt-4">AA Meetings</h1>
 		<!-- <p><strong><span style="color:red; font-weight: bold;">New Women's Meeting:</span> </strong> Every Tuesday at <span style="font-weight: bold;">5:30pm</span>
 		<span style="font-style: italic;">in the Small Room.</span>
 		<span style="white-space: nowrap; color:#d97705; font-weight: bold;">Childcare available.</span>
