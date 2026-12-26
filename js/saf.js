@@ -70,9 +70,9 @@ function openMail() {
 }
 
 const objMeetingsButtons = {
-	bMeetingsIP: { offClass: "btn-secondary", contentDiv: "divMeetingsIP" },
-	bMeetingsOL: { offClass: "btn-secondary-2", contentDiv: "divMeetingsOL" },
-	bMeetingsEV: { offClass: "btn-secondary", contentDiv: "divMeetingsEV" },
+	bMeetingsIP: { offClass: "btn-secondary", contentDiv: "divMeetingsIP", url: "/meetings" },
+	// bMeetingsOL: { offClass: "btn-secondary-2", contentDiv: "divMeetingsOL" },
+	bMeetingsEV: { offClass: "btn-secondary", contentDiv: "divMeetingsEV", url: "/meetings/events" },
 };
 
 function showAllMeetingGroups(){
@@ -99,6 +99,8 @@ function doMeetingsButtonClick() {
 	// $(".bMeetingsGroup").removeClass().addClass("btn bMeetingsGroup btn-secondary");
 	$(this).removeClass(objMeetingsButtons[thisId]["offClass"]).addClass("btn-primary active");
 	$("#" + objMeetingsButtons[thisId]["contentDiv"]).show();
+	// adjust the URL to be the one associated with this button
+	window.history.pushState({}, "", objMeetingsButtons[thisId]["url"]);
 }
 
 const objAboutButtons = {

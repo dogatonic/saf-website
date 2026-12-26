@@ -17,7 +17,7 @@ require_once(__ROOT__ . "/includes/data/inperson_meetings.php");
 		<div class="fixed-background fixed-background-nothome">
 			<div class="row text-light bannerOpaqueLayerGreen" style="height: 6rem; padding-top: 20px;">
 				<div class="col-12 text-center ">
-					<h1 class="clubhouseHeading">Northland Group Meetings & Events</h1>
+					<h1 class="clubhouseHeading">Meetings & Events</h1>
 				</div>
 			</div>
 			<div class="fixed-wrap">
@@ -45,7 +45,7 @@ require_once(__ROOT__ . "/includes/data/inperson_meetings.php");
 		<!-- END: Div for In Person meeting schedule -->
 
 		<!-- BEGIN: Div for Online meeting schedule -->
-		<?php require_once(__ROOT__ . "/includes/page_parts/meetings_online.php"); ?>
+		<?php // require_once(__ROOT__ . "/includes/page_parts/meetings_online.php"); ?>
 		<!-- END: Div for Online meeting schedule -->
 
 		<!-- BEGIN: Div for Events -->
